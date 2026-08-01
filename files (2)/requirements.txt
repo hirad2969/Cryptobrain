@@ -1,0 +1,47 @@
+# =============================================================================
+# CryptoBrainLive V4 - Requirements
+# =============================================================================
+
+# Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+pyarrow>=10.0.0  # For parquet support
+fastparquet>=0.8.0  # Alternative parquet engine
+
+# Technical Analysis & Markets
+ta-lib>=0.4.0
+pandas-ta>=0.3.0
+
+# Backtesting & Analysis
+backtrader>=1.9.0
+vectorbt>=0.24.0
+
+# Optimization
+scikit-optimize>=0.9.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.6.0
+plotly>=5.11.0
+seaborn>=0.12.0
+
+# Logging & Configuration
+python-dotenv>=0.21.0
+pyyaml>=6.0
+
+# Database (optional)
+sqlalchemy>=1.4.0
+psycopg2-binary>=2.9.0
+
+# API Integration (optional)
+ccxt>=2.0.0
+aiohttp>=3.8.0
+websockets>=10.0
+
+# Telegram Alerts (optional)
+python-telegram-bot>=13.0
+
+# Utils
+tqdm>=4.64.0
+pydantic>=1.10.0
+joblib>=1.2.0

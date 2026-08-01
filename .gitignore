@@ -1,0 +1,19 @@
+# فایل‌های داده حجیم (پارکت)
+*.parquet
+
+# فایل‌های موقت پایتون
+__pycache__/
+*.pyc
+*.pyo
+
+# فایل‌های خروجی بک‌تست
+backtest_trades.csv
+backtest_equity_curve.csv
+trades_baseline.csv
+trades_enhanced.csv
+backtest_summary.txt
+dna_report.txt
+
+# فایل‌های سیستم
+.DS_Store
+Thumbs.db
